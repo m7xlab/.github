@@ -29,7 +29,7 @@ An independent lab building open-source tools for data engineers, analysts and A
 **[fast2.dev](https://github.com/m7xlab/fast2.dev-platform)**: a complete data platform on your own Kubernetes, ready in hours.
 Replication, dbt, Airflow, data quality, catalog and BI behind one console and single sign-on. Runs on Google Cloud (GKE) or any Kubernetes cluster, with AWS (EKS) in preview.
 
-[![Release](https://img.shields.io/github/v/release/m7xlab/fast2.dev-platform?style=flat-square&color=F8832F&label=release)](https://github.com/m7xlab/fast2.dev-platform/releases)
+[![Release](https://img.shields.io/github/v/release/m7xlab/fast2.dev-platform?filter=v*&style=flat-square&color=F8832F&label=release)](https://github.com/m7xlab/fast2.dev-platform/releases)
 [![PyPI](https://img.shields.io/pypi/v/fast2dev?style=flat-square&color=F8832F)](https://pypi.org/project/fast2dev/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-F8832F?style=flat-square)](https://github.com/m7xlab/fast2.dev-platform/blob/main/LICENSE)
 [![Stars](https://img.shields.io/github/stars/m7xlab/fast2.dev-platform?style=flat-square)](https://github.com/m7xlab/fast2.dev-platform/stargazers)
