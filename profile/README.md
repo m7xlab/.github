@@ -1,105 +1,109 @@
-<!--
-  M7XLab organization profile README.
-  Rendered at: https://github.com/m7xlab
-  Brand: "Data, made approachable."
--->
-
 <div align="center">
 
-<!-- Wordmark / hero -->
-<img src="https://raw.githubusercontent.com/m7xlab/.github/main/profile/assets/m7xlab-wordmark.png" alt="m7xlab" width="420" />
+<img src="https://raw.githubusercontent.com/m7xlab/.github/main/profile/assets/m7xlab-wordmark.png" alt="m7xlab" width="360" />
 
-# **Data, made approachable.**
+### Data, made approachable.
 
-*An independent data lab. We build tools for engineers, analysts, and AI builders.*
+An independent lab building open-source tools for data engineers, analysts and AI builders.
 
----
-
-[**🌐 Visit m7xlab.top →**](https://m7xlab.top) &nbsp;·&nbsp;
-[**✉️ hello@m7xlab.top**](mailto:hello@m7xlab.top) &nbsp;·&nbsp;
-[**𝕏 @m7xlab**](https://x.com/m7xlab)
-
----
+[m7xlab.top](https://m7xlab.top) · [fast2.dev](https://fast2.dev) · [ivdrive.eu](https://ivdrive.eu) · [hello@m7xlab.top](mailto:hello@m7xlab.top)
 
 </div>
 
-## 👋 About
-
-**m7xlab** is a small, focused team building **approachable** tools in three areas:
-
-| Domain | What we ship | Where it lives |
-|---|---|---|
-| 🚗 **Electric vehicles** | Telemetry, battery health & driver analytics for VW Group EVs | [**iVDrive.eu**](https://ivdrive.eu) |
-| ☁️ **Developer infrastructure** | Self-hosted, opinionated platform stacks for data & AI teams | [**fast2.dev**](https://fast2.dev) |
-| 🧪 **The lab itself** | Experimental libraries, internal tools, and open-source releases | This GitHub org |
-
-We believe good data tools should feel calm, fast, and honest. No dark patterns. No lock-in. No surprises in the changelog.
-
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://fast2.dev">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m7xlab/fast2.dev-platform/main/.github/assets/logo-dark.png">
+<img src="https://raw.githubusercontent.com/m7xlab/fast2.dev-platform/main/.github/assets/logo-light.png" alt="fast2.dev" width="110">
+</picture>
+</a>
+</td>
+<td valign="top">
 
-| Project | What it is | Stars | Language |
-|---|---|---|---|
-| [**m7xlab/ivdrive**](https://github.com/m7xlab/ivdrive) | Premium EV data monitoring for Volkswagen Group EVs | ![](https://img.shields.io/github/stars/m7xlab/ivdrive?style=flat-square) | ![](https://img.shields.io/github/languages/top/m7xlab/ivdrive?style=flat-square) |
+**[fast2.dev](https://github.com/m7xlab/fast2.dev-platform)**: a complete data platform on your own Kubernetes, ready in hours.
+Replication, dbt, Airflow, data quality, catalog and BI behind one console and single sign-on. Runs on Google Cloud (GKE) or any Kubernetes cluster, with AWS (EKS) in preview.
 
-</div>
+[![Release](https://img.shields.io/github/v/release/m7xlab/fast2.dev-platform?style=flat-square&color=F8832F&label=release)](https://github.com/m7xlab/fast2.dev-platform/releases)
+[![PyPI](https://img.shields.io/pypi/v/fast2dev?style=flat-square&color=F8832F)](https://pypi.org/project/fast2dev/)
+[![License](https://img.shields.io/badge/license-Apache--2.0-F8832F?style=flat-square)](https://github.com/m7xlab/fast2.dev-platform/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/m7xlab/fast2.dev-platform?style=flat-square)](https://github.com/m7xlab/fast2.dev-platform/stargazers)
 
-More repositories are private while we harden them for public release. Watch the org to get notified when we open-source new projects.
+[Website](https://fast2.dev) · [Docs](https://fast2.dev/docs/) · [Discussions](https://github.com/m7xlab/fast2.dev-platform/discussions)
 
----
+</td>
+</tr>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://github.com/m7xlab/dbt-f2dq">
+<img src="https://raw.githubusercontent.com/m7xlab/dbt-f2dq/main/assets/f2dq-icon-256.png" alt="f2dq" width="80">
+</a>
+</td>
+<td valign="top">
 
-## 🛠️ Tech Stack
+**[f2dq](https://github.com/m7xlab/dbt-f2dq)**: data quality for dbt.
+Table metrics, anomaly detection, schema changes and test history, stored as plain tables in your own warehouse. Works on Postgres, BigQuery, DuckDB and MotherDuck. It powers the data quality module of fast2.dev and works in any dbt project.
 
-We build with:
+[![Release](https://img.shields.io/github/v/release/m7xlab/dbt-f2dq?style=flat-square&color=F8832F&label=release)](https://github.com/m7xlab/dbt-f2dq/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/m7xlab/dbt-f2dq/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/m7xlab/dbt-f2dq/actions/workflows/ci.yml)
+[![dbt](https://img.shields.io/badge/dbt-1.12-FF694B?style=flat-square&logo=dbt&logoColor=white)](https://github.com/m7xlab/dbt-f2dq)
+[![Stars](https://img.shields.io/github/stars/m7xlab/dbt-f2dq?style=flat-square)](https://github.com/m7xlab/dbt-f2dq/stargazers)
+
+[Docs](https://fast2.dev/docs/modules/data-quality) · [Quick start](https://github.com/m7xlab/dbt-f2dq#quick-start)
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://ivdrive.eu">
+<img src="https://raw.githubusercontent.com/m7xlab/ivdrive/main/assets/ivdrive_logo_v1_original.png" alt="iVDrive" width="80">
+</a>
+</td>
+<td valign="top">
+
+**[iVDrive](https://github.com/m7xlab/ivdrive)**: EV data monitoring for Volkswagen Group cars.
+Trips, charging, battery health and driving statistics, with an assistant that answers questions about your own data.
+
+[![Release](https://img.shields.io/github/v/release/m7xlab/ivdrive?style=flat-square&color=2ea44f&label=release)](https://github.com/m7xlab/ivdrive/releases)
+[![Stars](https://img.shields.io/github/stars/m7xlab/ivdrive?style=flat-square)](https://github.com/m7xlab/ivdrive/stargazers)
+
+[Website](https://ivdrive.eu) · [Issues](https://github.com/m7xlab/ivdrive/issues)
+
+</td>
+</tr>
+</table>
+
+## How we build
+
+Open source first, no lock-in, no dark patterns. Everything runs on infrastructure you control.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
----
+## Get in touch
 
-## 📊 By the numbers
-
-<div align="center">
-
-![](https://img.shields.io/github/followers/m7xlab?style=social)
-![](https://img.shields.io/github/stars/m7xlab/ivdrive?style=social)
-
-</div>
-
----
-
-## 🤝 Connect
-
-We're easiest to reach by email — we read every message.
-
-- **Website:** [m7xlab.top](https://m7xlab.top)
-- **General inquiries:** [hello@m7xlab.top](mailto:hello@m7xlab.top)
-- **Support:** [support@m7xlab.top](mailto:support@m7xlab.top)
-- **X / Twitter:** [@m7xlab](https://x.com/m7xlab)
-
-For product support, please use the issue tracker on the relevant repository (e.g. [m7xlab/ivdrive/issues](https://github.com/m7xlab/ivdrive/issues)).
-
----
-
-## 📜 License & trademarks
-
-Source code in our public repositories is released under the license declared in each repo (mostly MIT). The **m7xlab** name, logo mark, and project descriptions are trademarks of m7xlab.
+- **Questions and ideas:** [fast2.dev Discussions](https://github.com/m7xlab/fast2.dev-platform/discussions)
+- **Bugs:** the issue tracker of each project: [fast2.dev](https://github.com/m7xlab/fast2.dev-platform/issues), [f2dq](https://github.com/m7xlab/dbt-f2dq/issues), [iVDrive](https://github.com/m7xlab/ivdrive/issues)
+- **Email:** [hello@m7xlab.top](mailto:hello@m7xlab.top), or [support@fast2.dev](mailto:support@fast2.dev) for fast2.dev
+- **X:** [@m7xlab](https://x.com/m7xlab)
 
 <div align="center">
 
-<sub>Built quietly in Europe · 2025–2026</sub>
+<sub>Code in each repository is released under its own license · Built in Europe · 2025–2026</sub>
 
 </div>
