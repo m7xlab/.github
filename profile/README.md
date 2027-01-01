@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/m7xlab/.github/main/profile/assets/m7xlab-wordmark.png" alt="m7xlab" width="360" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m7xlab/.github/main/profile/assets/m7xlab-lockup-dark.png">
+<img src="https://raw.githubusercontent.com/m7xlab/.github/main/profile/assets/m7xlab-lockup-light.png" alt="M7XLab" width="380" />
+</picture>
 
-### Data, made approachable.
+### A data community, driven by engineers.
 
-An independent lab building open-source tools for data engineers, analysts and AI builders.
+M7XLab brings together people who work with data and people who are curious about it.
+We build open-source tools, services and instruments that collect, move and explain data.
 
-[m7xlab.top](https://m7xlab.top) · [fast2.dev](https://fast2.dev) · [ivdrive.eu](https://ivdrive.eu) · [hello@m7xlab.top](mailto:hello@m7xlab.top)
+[m7xlab.top](https://m7xlab.top) · [Join the Slack](https://join.slack.com/t/m7xlabworkspace/shared_invite/zt-4mld5s99w-Jo_LZbuwU7VXDMcbTA3OXg) · [fast2.dev](https://fast2.dev) · [ivdrive.eu](https://ivdrive.eu) · [hello@m7xlab.top](mailto:hello@m7xlab.top)
 
 </div>
 
@@ -97,6 +101,7 @@ Open source first, no lock-in, no dark patterns. Everything runs on infrastructu
 
 ## Get in touch
 
+- **Community chat:** [M7XLab Slack](https://join.slack.com/t/m7xlabworkspace/shared_invite/zt-4mld5s99w-Jo_LZbuwU7VXDMcbTA3OXg)
 - **Questions and ideas:** [fast2.dev Discussions](https://github.com/m7xlab/fast2.dev-platform/discussions)
 - **Bugs:** the issue tracker of each project: [fast2.dev](https://github.com/m7xlab/fast2.dev-platform/issues), [f2dq](https://github.com/m7xlab/dbt-f2dq/issues), [iVDrive](https://github.com/m7xlab/ivdrive/issues)
 - **Email:** [hello@m7xlab.top](mailto:hello@m7xlab.top), or [support@fast2.dev](mailto:support@fast2.dev) for fast2.dev
@@ -104,6 +109,6 @@ Open source first, no lock-in, no dark patterns. Everything runs on infrastructu
 
 <div align="center">
 
-<sub>Code in each repository is released under its own license · Built in Europe · 2025–2026</sub>
+<sub>Code in each repository is released under its own license · Built in Europe · 2025–2027</sub>
 
 </div>
